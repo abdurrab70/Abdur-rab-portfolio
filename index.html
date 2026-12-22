@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdur Rab | Full Stack Developer</title>
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="header">
+      <nav class="navbar container">
+        <a href="#" class="logo">Abdur<span> Rab.</span></a>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <p class="subtitle">Hello, I'm</p>
+          <h1 class="title">Abdur Rab</h1>
+          <h2 class="role">Full Stack Web Developer</h2>
+          <p class="description">
+            A passionate Diploma in CSE graduate specializing in building
+            scalable web applications and seamless user experiences. I turn
+            ideas into reality using modern web technologies.
+          </p>
+          <div class="hero-btns">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-image reveal">
+          <img src="./image/profile-image.png" class="image-placeholder" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title reveal">About Me</h2>
+        <div class="about-content reveal">
+          <p>
+            I have recently completed my
+            <strong>Diploma in Computer Science & Engineering (CSE)</strong>.
+            Throughout my academic journey and personal projects, I have
+            developed a strong foundation in both frontend and backend
+            technologies.
+          </p>
+          <p>
+            I am highly motivated to build efficient, scalable, and
+            user-friendly web applications. My goal is to leverage my full-stack
+            engineering skills to solve real-world problems and contribute to
+            innovative tech teams. I am a quick learner, a team player, and
+            always eager to explore new technologies.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <h3>10+</h3>
+              <p>Projects Completed</p>
+            </div>
+            <div class="stat">
+              <h3>3+</h3>
+              <p>Tech Stacks Mastered</p>
+            </div>
+            <div class="stat">
+              <h3>100%</h3>
+              <p>Dedication</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section-title reveal">My Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-category reveal">
+            <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
+            <ul>
+              <li>HTML5 & CSS3</li>
+              <li>JavaScript (ES6+)</li>
+              <li>React.js / Next.js</li>
+              <li>Tailwind CSS / Bootstrap</li>
+            </ul>
+          </div>
+          <div class="skill-category reveal">
+            <h3><i class="fas fa-server"></i> Backend</h3>
+            <ul>
+              <li>Node.js & Express.js</li>
+              <li>RESTful API Design</li>
+              <li>Authentication (JWT)</li>
+              <li>Python / FastAPI</li>
+            </ul>
+          </div>
+          <div class="skill-category reveal">
+            <h3><i class="fas fa-database"></i> Database & Tools</h3>
+            <ul>
+              <li>MongoDB / PostgreSQL</li>
+              <li>Git & GitHub</li>
+              <li>Docker</li>
+              <li>Postman / VS Code</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title reveal">Featured Projects</h2>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card reveal">
+            <div class="project-img">
+              <i class="fas fa-money-check"
+                ><img
+                  class="!block !h-[30px] !w-[30px] !object-contain"
+                  src="/logo.svg"
+                  alt=""
+              /></i>
+            </div>
+            <div class="project-info">
+              <h3>MoneyTrack Web App</h3>
+              <p>
+                A full-stack Money Tracking platform with user authentication.
+              </p>
+              <div class="project-tech">
+                <span>React</span>
+                <span>Tailwind CSS</span>
+                <span>Redux Toolkit</span>
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>OAuth</span>
+                <span>MongoDB</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/abdurrab70/MoneyFlow-Expense-Tracking"
+                  target="_blank"
+                  class="btn-link"
+                  ><i class="fas fa-external-link-alt"></i> Live Demo</a
+                >
+                <a
+                  href="https://money-flow-expense-tracking.vercel.app/"
+                  target="_blank"
+                  class="btn-link"
+                  ><i class="fab fa-github"></i> GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+          <!-- Project 2 -->
+          <div class="project-card reveal">
+            <div class="project-img">
+              <i class="fas fa-tasks"></i>
+            </div>
+            <div class="project-info">
+              <h3>Real-time Todo App</h3>
+              <p>
+                A collaborative task manager with one account multiple device
+                functionality, real-time updates.
+              </p>
+              <div class="project-tech">
+                <span>React.js</span>
+                <span>Tailwind CSS</span>
+                <span>Redux Toolkit</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://mern-todo-app-sepia-zeta.vercel.app/"
+                  target="_blank"
+                  class="btn-link"
+                  ><i class="fas fa-external-link-alt"></i> Live Demo</a
+                >
+                <a
+                  href="https://github.com/abdurrab70/mern-todo-app"
+                  target="_blank"
+                  class="btn-link"
+                  ><i class="fab fa-github"></i> GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+          <!-- Project 3 -->
+          <div class="project-card reveal">
+            <div class="project-img">
+              <i class="fas fa-cloud-sun"></i>
+            </div>
+            <div class="project-info">
+              <h3>Cloudia Weather App</h3>
+              <p>
+                A responsive weather application that fetches real-time data
+                using third-party APIs, featuring dynamic UI based on weather
+                conditions.
+              </p>
+              <div class="project-tech">
+                <span>React.js</span>
+                <span>JavaScript</span>
+                <span>REST API</span>
+                <span>Tailwind CSS</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://cloudia-app-eight.vercel.app/"
+                  class="btn-link"
+                  target="_blank"
+                  ><i class="fas fa-external-link-alt"></i> Live Demo</a
+                >
+                <a
+                  href="https://github.com/abdurrab70/cloudia-weather-app"
+                  class="btn-link"
+                  target="_blank"
+                  ><i class="fab fa-github"></i> GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+          <!-- Project  -->
+          <div class="project-card reveal">
+            <div class="project-img">
+              <i class="fas fa-clock"></i>
+            </div>
+            <div class="project-info">
+              <h3>Green Hour – Work Time Tracking App</h3>
+              <p>
+                A full-stack time tracking app with real-time work sessions,
+                productivity insights, session history, and responsive web and
+                mobile support.
+              </p>
+              <div class="project-tech">
+                <span>React.js</span>
+                <span>JavaScript</span>
+                <span>Tailwind CSS</span>
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>MongoDB</span>
+                <span>Redux Toolkit</span>
+                <span>Socket.IO</span>
+                <span>React Native</span>
+                <span>Expo</span>
+                <span>REST API</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://green-hour-time-tracking.vercel.app/"
+                  class="btn-link"
+                  target="_blank"
+                  ><i class="fas fa-external-link-alt"></i> Live Demo</a
+                >
+                <a
+                  href="https://github.com/abdurrab70/Green-Hour-Time-Tracking"
+                  class="btn-link"
+                  target="_blank"
+                  ><i class="fab fa-github"></i> GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title reveal">Get In Touch</h2>
+        <div class="contact-content reveal">
+          <p>
+            I enjoy turning ideas into functional, well-crafted web applications. Whether it's discussing a project, exploring collaboration opportunities, or sharing ideas about technology, I'd be happy to connect.
+          </p>
+          <div class="contact-info">
+            <a href="mailto:cse.abdur.rab@gmail.com" class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <span>cse.abdur.rab@gmail.com</span>
+            </a>
+            <a href="tel:+880180319270" class="contact-item">
+              <i class="fas fa-phone"></i>
+              <span>+8801580-319270</span>
+            </a>
+            <a href="#" class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Dhaka, Bangladesh</span>
+            </a>
+          </div>
+          <div class="social-links">
+            <div class="social-links">
+    <a href="https://github.com/abdurrab70"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="GitHub">
+        <i class="fab fa-github"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/in/md-abdur-rab-90b110185"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="LinkedIn">
+        <i class="fab fa-linkedin-in"></i>
+    </a>
+
+    <a href="https://discord.com/users/1513803127663366287"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Discord">
+        <i class="fab fa-discord"></i>
+    </a>
+
+    <a href="https://api.whatsapp.com/send/?text&username=abdur_rab2001&type=username&app_absent=0"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>
+          &copy; 2026 Abdur Rab. All Right Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
